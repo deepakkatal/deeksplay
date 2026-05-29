@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Deeksplay",
+  "description": "A Spotify-inspired Android smartwatch music streaming app featuring persistent background playback, YouTube streaming gateway extraction, offline Room caching, and custom high-fidelity smartwatch player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
